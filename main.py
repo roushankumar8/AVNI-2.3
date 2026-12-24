@@ -2,10 +2,10 @@ import threading
 
 import speech_recognition as sr
 
-from dashboard import Dashboard
-from voice import VoiceEngine
-from gemini_brain import GeminiBrain
-from actions import ActionManager
+from dashboard.dashboard import Dashboard
+from module.voice import VoiceEngine
+from core.gemini_brain import GeminiBrain
+from module.actions import ActionManager
 
 
 class Avni:
